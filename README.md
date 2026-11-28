@@ -12,22 +12,22 @@
 
 | Metric | Yesterday | Prior 7 Days | Prior 28 Days | Prior 365 Days |
 | --- | ---: | ---: | ---: | ---: |
-| Input activity (Linux) | 1.1h | 4.9h | 14.3h | ~224h* |
-| Interactive human attention | 1.4h | 2.7h | 9.5h | 168.4h |
-| Interactive AI generation | 0.5h | 10.4h | 15.5h | 331.5h |
-| Worker-classified human attention | 0.3h | 1.5h | 17.9h | 82.9h |
-| Worker/headless AI generation | 1.0h | 5.7h | 46.7h | 1431.8h |
-| Additive observed work | 3.3h | 20.3h | 89.7h | 2,009.1h |
-| Interactive sessions | 2 | 53 | 66 | 242 |
-| Worker sessions | 35 | 108 | 1,280 | 17,470 |
+| Input activity (Linux) | 0h | 3.3h | 14.3h | ~215h* |
+| Interactive human attention | 0.0h | 2.2h | 9.0h | 168.4h |
+| Interactive AI generation | 0.0h | 3.7h | 15.3h | 331.5h |
+| Worker-classified human attention | 0.0h | 1.5h | 17.9h | 82.9h |
+| Worker/headless AI generation | 1.3h | 7.0h | 47.7h | 1433.1h |
+| Additive observed work | 1.3h | 14.5h | 89.8h | 2,010.5h |
+| Interactive sessions | 0 | 7 | 64 | 242 |
+| Worker sessions | 15 | 106 | 1,267 | 17,470 |
 
-_Input activity from linux-input-activity:idle-cutoff-300s; collection status: ok. Input sampling began 2026-11-04 (23.3 of 28 days sampled); earlier days are not counted. Latest sample measured: desktop input. *365-day estimate uses observed calendar coverage._
+_Input activity from linux-input-activity:idle-cutoff-300s; collection status: ok. Input sampling began 2026-11-04 (24.3 of 28 days sampled); earlier days are not counted. Latest sample measured: desktop input. *365-day estimate uses observed calendar coverage._
 
 _Periods are completed local calendar days ending at midnight; today is excluded._
 
 _Human attention is unioned wall-clock time, so overlapping sessions are not double-counted. AI generation is additive machine work across sessions; it is not wall-clock concurrency._
 
-_AI session 365-day totals cover 149 days of local assistant session history (not extrapolated)._
+_AI session 365-day totals cover 150 days of local assistant session history (not extrapolated)._
 
 ## AI Model Usage (last 30 days)
 
@@ -101,7 +101,7 @@ _29,737.8M total tokens processed. 96.2% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-11-28 22:07 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-11-28 23:07 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
