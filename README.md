@@ -19,7 +19,7 @@
 | Worker/headless AI generation | 1.3h | 7.0h | 47.7h | 1433.1h |
 | Additive observed work | 1.3h | 14.5h | 89.8h | 2,010.5h |
 | Interactive sessions | 0 | 7 | 64 | 242 |
-| Worker sessions | 22 | 113 | 1,274 | 17,477 |
+| Worker sessions | 25 | 116 | 1,277 | 17,480 |
 
 _Input activity from linux-input-activity:idle-cutoff-300s; collection status: ok. Input sampling began 2026-11-04 (24.3 of 28 days sampled); earlier days are not counted. Latest sample measured: desktop input. *365-day estimate uses observed calendar coverage._
 
@@ -101,7 +101,7 @@ _29,743.1M total tokens processed. 96.2% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-11-29 07:07 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-11-29 08:07 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
