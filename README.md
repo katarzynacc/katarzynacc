@@ -34,20 +34,20 @@ _AI session 365-day totals cover 156 days of local assistant session history (no
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | claude-sonnet-5-5 | 4,056 | 8K | 1.3M | 264.9M | 30.9M | 89.5% | 291 | 17.8h |
-| gpt-5.6-terra | 2,555 | 12.9M | 548K | 198.0M | 0 | 93.9% | 164 | 15.7h |
+| gpt-5.6-terra | 2,539 | 12.8M | 546K | 197.4M | 0 | 93.9% | 162 | 15.6h |
 | claude-opus-4-6 | 2,097 | 2K | 490K | 183.3M | 6.7M | 96.4% | 133 | 12.7h |
 | deepseek-v4.1-flash | 1,242 | 2.9M | 252K | 110.6M | 0 | 97.4% | 41 | 5.9h |
 | gpt-5.6-sol | 931 | 4.9M | 146K | 58.5M | 0 | 92.2% | 93 | 4.7h |
 | deepseek-v4.1-flash-free | 760 | 2.2M | 196K | 74.2M | 0 | 97.0% | 9 | 5.2h |
-| gpt-5.6-luna | 368 | 7.2M | 29K | 995K | 0 | 12.0% | 363 | 0.8h |
+| gpt-5.6-luna | 365 | 7.2M | 29K | 995K | 0 | 12.1% | 360 | 0.8h |
 | claude-sonnet-4-6 | 359 | 470 | 82K | 36.7M | 2.0M | 94.6% | 6 | 2.3h |
 | gpt-6-luna | 187 | 698K | 24K | 16.0M | 0 | 95.8% | 5 | 1.1h |
 | gpt-6-luna-fast | 36 | 297K | 9K | 4.1M | 0 | 93.4% | 1 | 0.3h |
 | claude-haiku-5-5 | 7 | 28 | 13K | 35K | 653K | 5.2% | 6 | 0.0h |
 | gpt-6-sol | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **12,599** | **31.4M** | **3.0M** | **947.8M** | **40.5M** | **92.9%** | **1,099** | **66.4h** |
+| **Total** | **12,580** | **31.2M** | **3.0M** | **947.2M** | **40.5M** | **93%** | **1,094** | **66.4h** |
 
-_1,022.9M total tokens processed. 92.9% cache hit rate._
+_1,022.0M total tokens processed. 93% cache hit rate._
 
 ## AI Model Usage (all time)
 
@@ -101,7 +101,7 @@ _29,821.4M total tokens processed. 96.2% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-04 23:38 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-05 00:38 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
