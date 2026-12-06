@@ -19,7 +19,7 @@
 | Worker/headless AI generation | 1.7h | 8.5h | 50.2h | 1441.6h |
 | Additive observed work | 4.5h | 12.4h | 95.3h | 2,022.8h |
 | Interactive sessions | 3 | 4 | 67 | 246 |
-| Worker sessions | 45 | 124 | 902 | 17,593 |
+| Worker sessions | 48 | 127 | 905 | 17,596 |
 
 _Input activity from linux-input-activity:idle-cutoff-300s; collection status: ok. Latest sample measured: desktop input. *365-day estimate uses observed calendar coverage._
 
@@ -34,19 +34,19 @@ _AI session 365-day totals cover 157 days of local assistant session history (no
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | claude-sonnet-5-5 | 4,053 | 8K | 1.3M | 264.9M | 30.9M | 89.5% | 288 | 17.7h |
-| gpt-5.6-terra | 2,984 | 15.4M | 656K | 233.3M | 0 | 93.8% | 180 | 18.9h |
+| gpt-5.6-terra | 3,027 | 15.7M | 667K | 238.3M | 0 | 93.8% | 183 | 19.2h |
 | claude-opus-4-6 | 2,097 | 2K | 490K | 183.3M | 6.7M | 96.4% | 133 | 12.7h |
 | deepseek-v4.1-flash | 1,242 | 2.9M | 252K | 110.6M | 0 | 97.4% | 41 | 5.9h |
-| gpt-5.6-sol | 951 | 4.9M | 148K | 61.4M | 0 | 92.6% | 85 | 5.1h |
+| gpt-5.6-sol | 954 | 4.9M | 149K | 61.8M | 0 | 92.6% | 85 | 5.2h |
 | deepseek-v4.1-flash-free | 883 | 2.8M | 220K | 83.8M | 0 | 96.7% | 11 | 5.8h |
 | claude-sonnet-4-6 | 359 | 470 | 82K | 36.7M | 2.0M | 94.6% | 6 | 2.3h |
-| gpt-5.6-luna | 283 | 5.6M | 27K | 804K | 0 | 12.4% | 278 | 0.6h |
+| gpt-5.6-luna | 281 | 5.6M | 27K | 804K | 0 | 12.5% | 276 | 0.6h |
 | gpt-6-luna | 202 | 762K | 26K | 16.4M | 0 | 95.6% | 6 | 1.3h |
 | claude-haiku-5-5 | 7 | 28 | 13K | 35K | 653K | 5.2% | 6 | 0.0h |
 | gpt-6-sol | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **13,062** | **32.6M** | **3.2M** | **991.6M** | **40.5M** | **93.1%** | **1,020** | **70.4h** |
+| **Total** | **13,106** | **32.9M** | **3.2M** | **996.9M** | **40.5M** | **93.1%** | **1,021** | **70.7h** |
 
-_1,068.0M total tokens processed. 93.1% cache hit rate._
+_1,073.6M total tokens processed. 93.1% cache hit rate._
 
 ## AI Model Usage (all time)
 
@@ -54,9 +54,9 @@ _1,068.0M total tokens processed. 93.1% cache hit rate._
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | claude-sonnet-4-6 | 207,365 | 222K | 69.3M | 20,529.9M | 607.8M | 97.1% | 5,018 | 1,143.4h |
 | claude-opus-4-6 | 18,867 | 20K | 5.8M | 1,875.8M | 64.4M | 96.7% | 873 | 107.3h |
-| gpt-5.6-sol | 15,361 | 73.9M | 3.2M | 1,235.5M | 0 | 94.4% | 860 | 107.1h |
+| gpt-5.6-sol | 15,364 | 73.9M | 3.2M | 1,235.9M | 0 | 94.4% | 860 | 107.1h |
 | deepseek-v4-flash-free | 15,088 | 36.8M | 3.1M | 1,278.4M | 0 | 97.2% | 199 | 47.7h |
-| gpt-5.6-terra | 13,353 | 80.0M | 2.8M | 1,017.1M | 0 | 92.7% | 1,622 | 86.2h |
+| gpt-5.6-terra | 13,396 | 80.4M | 2.8M | 1,022.0M | 0 | 92.7% | 1,625 | 86.5h |
 | claude-sonnet-4-5 | 10,580 | 52K | 2.9M | 499.3M | 33.2M | 93.8% | 339 | 35.9h |
 | gpt-5.6-luna | 7,321 | 87.7M | 436K | 81.0M | 0 | 48.0% | 6,524 | 26.3h |
 | claude-sonnet-5-5 | 6,871 | 15K | 2.0M | 412.6M | 57.3M | 87.8% | 597 | 29.9h |
@@ -83,9 +83,9 @@ _1,068.0M total tokens processed. 93.1% cache hit rate._
 | gpt-6-astra | 1 | 7K | 505 | 0 | 0 | 0.0% | 1 | 0.0h |
 | gpt-6-sol | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
 | pool-account-management | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **318,212** | **368.7M** | **94.8M** | **28,650.0M** | **777.9M** | **96.2%** | **16,699** | **1,759.3h** |
+| **Total** | **318,258** | **369.1M** | **94.8M** | **28,655.3M** | **777.9M** | **96.2%** | **16,702** | **1,759.6h** |
 
-_29,891.6M total tokens processed. 96.2% cache hit rate._
+_29,897.3M total tokens processed. 96.2% cache hit rate._
 <!-- STATS-END -->
 
 <!-- CONTRIBUTIONS-START -->
@@ -100,7 +100,7 @@ _29,891.6M total tokens processed. 96.2% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-06 14:09 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-06 15:09 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
