@@ -40,13 +40,13 @@ _AI session 365-day totals cover 157 days of local assistant session history (no
 | gpt-5.6-sol | 921 | 4.7M | 142K | 59.7M | 0 | 92.6% | 83 | 5.0h |
 | deepseek-v4.1-flash-free | 883 | 2.8M | 220K | 83.8M | 0 | 96.7% | 11 | 5.8h |
 | claude-sonnet-4-6 | 359 | 470 | 82K | 36.7M | 2.0M | 94.6% | 6 | 2.3h |
-| gpt-5.6-luna | 296 | 5.8M | 26K | 845K | 0 | 12.6% | 291 | 0.7h |
+| gpt-5.6-luna | 293 | 5.8M | 26K | 845K | 0 | 12.7% | 288 | 0.7h |
 | gpt-6-luna | 202 | 762K | 26K | 16.4M | 0 | 95.6% | 6 | 1.3h |
 | claude-haiku-5-5 | 7 | 28 | 13K | 35K | 653K | 5.2% | 6 | 0.0h |
 | gpt-6-sol | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **12,930** | **32.0M** | **3.1M** | **980.4M** | **40.5M** | **93.1%** | **1,027** | **69.3h** |
+| **Total** | **12,927** | **31.9M** | **3.1M** | **980.4M** | **40.5M** | **93.1%** | **1,024** | **69.3h** |
 
-_1,056.2M total tokens processed. 93.1% cache hit rate._
+_1,056.1M total tokens processed. 93.1% cache hit rate._
 
 ## AI Model Usage (all time)
 
@@ -100,7 +100,7 @@ _29,878.0M total tokens processed. 96.2% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-06 07:09 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-06 08:09 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
