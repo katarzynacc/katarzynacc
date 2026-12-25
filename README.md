@@ -12,14 +12,14 @@
 
 | Metric | Yesterday | Prior 7 Days | Prior 28 Days | Prior 365 Days |
 | --- | ---: | ---: | ---: | ---: |
-| Input activity (Linux) | 0.2h | 0.8h | 4.5h | ~128h* |
-| Interactive human attention | 0.0h | 0.0h | 3.4h | 170.4h |
-| Interactive AI generation | 0.0h | 0.0h | 1.3h | 332.2h |
-| Worker-classified human attention | 0.0h | 0.0h | 3.9h | 86.5h |
-| Worker/headless AI generation | 0.0h | 5.5h | 27.8h | 1458.5h |
-| Additive observed work | 0.0h | 5.5h | 36.4h | 2,042.2h |
-| Interactive sessions | 0 | 0 | 6 | 246 |
-| Worker sessions | 0 | 78 | 333 | 17,767 |
+| Input activity (Linux) | 0.5h | 1.3h | 3.9h | ~130h* |
+| Interactive human attention | 0.0h | 0.0h | 2.0h | 170.4h |
+| Interactive AI generation | 0.0h | 0.0h | 0.8h | 332.2h |
+| Worker-classified human attention | 0.0h | 0.0h | 3.6h | 86.5h |
+| Worker/headless AI generation | 0.0h | 5.5h | 26.7h | 1458.5h |
+| Additive observed work | 0.0h | 5.5h | 33.1h | 2,042.2h |
+| Interactive sessions | 0 | 0 | 4 | 246 |
+| Worker sessions | 0 | 78 | 313 | 17,767 |
 
 _Input activity from linux-input-activity:idle-cutoff-300s; collection status: ok. Latest sample measured: desktop input. *365-day estimate uses observed calendar coverage._
 
@@ -34,13 +34,13 @@ _AI session 365-day totals cover 175 days of local assistant session history (no
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | gpt-5.6-terra | 2,492 | 13.5M | 548K | 173.1M | 0 | 92.7% | 177 | 15.3h |
-| claude-opus-4-6 | 1,146 | 1K | 257K | 94.8M | 3.1M | 96.8% | 57 | 7.7h |
+| claude-opus-4-6 | 1,145 | 1K | 257K | 94.8M | 3.0M | 96.8% | 56 | 7.7h |
 | claude-sonnet-5-5 | 637 | 1K | 190K | 34.6M | 5.3M | 86.7% | 70 | 2.9h |
 | gpt-5.6-sol | 620 | 2.8M | 107K | 40.4M | 0 | 93.4% | 41 | 3.4h |
 | gpt-6-luna | 137 | 532K | 18K | 12.1M | 0 | 95.8% | 4 | 0.7h |
 | deepseek-v4.1-flash-free | 123 | 593K | 23K | 9.5M | 0 | 94.1% | 2 | 0.6h |
 | gpt-5.6-luna | 6 | 143K | 2K | 50K | 0 | 25.9% | 4 | 0.0h |
-| **Total** | **5,161** | **17.6M** | **1.1M** | **364.8M** | **8.4M** | **93.3%** | **353** | **30.6h** |
+| **Total** | **5,160** | **17.6M** | **1.1M** | **364.8M** | **8.4M** | **93.3%** | **352** | **30.6h** |
 
 _392.1M total tokens processed. 93.3% cache hit rate._
 
@@ -96,7 +96,7 @@ _30,064.3M total tokens processed. 96.1% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-25 20:13 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-25 23:13 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
