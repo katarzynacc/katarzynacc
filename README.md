@@ -35,14 +35,14 @@ _AI session 365-day totals cover 175 days of local assistant session history (no
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | gpt-5.6-terra | 2,492 | 13.5M | 548K | 173.1M | 0 | 92.7% | 177 | 15.3h |
 | claude-opus-4-6 | 1,191 | 1K | 272K | 97.5M | 3.2M | 96.8% | 59 | 7.9h |
-| claude-sonnet-5-5 | 644 | 1K | 192K | 34.7M | 6.0M | 85.1% | 72 | 2.9h |
+| claude-sonnet-5-5 | 640 | 1K | 191K | 34.7M | 5.6M | 86.0% | 72 | 2.9h |
 | gpt-5.6-sol | 620 | 2.8M | 107K | 40.4M | 0 | 93.4% | 41 | 3.4h |
 | gpt-6-luna | 137 | 532K | 18K | 12.1M | 0 | 95.8% | 4 | 0.7h |
 | deepseek-v4.1-flash-free | 123 | 593K | 23K | 9.5M | 0 | 94.1% | 2 | 0.6h |
 | gpt-5.6-luna | 6 | 143K | 2K | 50K | 0 | 25.9% | 4 | 0.0h |
-| **Total** | **5,213** | **17.6M** | **1.1M** | **367.6M** | **9.3M** | **93.2%** | **357** | **30.9h** |
+| **Total** | **5,209** | **17.6M** | **1.1M** | **367.5M** | **8.8M** | **93.3%** | **357** | **30.8h** |
 
-_395.8M total tokens processed. 93.2% cache hit rate._
+_395.2M total tokens processed. 93.3% cache hit rate._
 
 ## AI Model Usage (all time)
 
@@ -96,7 +96,7 @@ _30,064.3M total tokens processed. 96.1% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-25 18:13 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-25 19:13 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
