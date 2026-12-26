@@ -1,10 +1,10 @@
 {
   "schema": "aidevops.total-contributions/v1",
   "user": "katarzynacc",
-  "updated": "2026-12-25",
-  "through": "2026-12-24",
+  "updated": "2026-12-26",
+  "through": "2026-12-25",
   "metric": "GitHub contributionCalendar.totalContributions",
-  "total": 4253,
+  "total": 4266,
   "months": [
     {
       "month": "2026-04",
@@ -48,8 +48,8 @@
     },
     {
       "month": "2026-12",
-      "total": 154,
-      "cumulative": 4253
+      "total": 167,
+      "cumulative": 4266
     }
   ]
 }
